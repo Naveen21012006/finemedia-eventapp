@@ -1,0 +1,109 @@
+{
+  "app": "event-manager",
+  "version": 1,
+  "savedAt": "2027-01-14T08:00:00.000Z",
+  "documents": [
+    {
+      "collection": "events",
+      "id": "E1",
+      "data": {
+        "name": "Sharma Wedding",
+        "category": "Wedding",
+        "clientName": "Priya Nair",
+        "contactNumber": "+971 50 123 4567",
+        "eventDate": "2027-01-16",
+        "startTime": "18:00",
+        "endTime": "02:00",
+        "venue": "Grand Hall",
+        "location": "https://maps.example/x",
+        "description": "Dinner for 200",
+        "internalNotes": "Deposit not paid",
+        "id": "E1",
+        "status": "pending_confirmation",
+        "createdAt": "2027-01-10T08:00:00.000Z",
+        "updatedAt": "2027-01-10T08:00:00.000Z",
+        "confirmedAt": null,
+        "cancelledAt": null
+      }
+    },
+    {
+      "collection": "events",
+      "id": "E2",
+      "data": {
+        "name": "Gala “Ünal” 🎉",
+        "category": "",
+        "clientName": "Priya Nair",
+        "contactNumber": "",
+        "eventDate": "2027-01-16",
+        "startTime": "18:00",
+        "endTime": "02:00",
+        "venue": "",
+        "location": "",
+        "description": "",
+        "internalNotes": "",
+        "id": "E2",
+        "status": "confirmed",
+        "createdAt": "2027-01-10T08:00:00.000Z",
+        "updatedAt": "2027-01-12T09:00:00.000Z",
+        "confirmedAt": "2027-01-12T09:00:00.000Z",
+        "cancelledAt": null
+      }
+    },
+    {
+      "collection": "events",
+      "id": "E3",
+      "data": {
+        "name": "Trade fair",
+        "category": "Wedding",
+        "clientName": "Priya Nair",
+        "contactNumber": "+971 50 123 4567",
+        "eventDate": "2027-01-16",
+        "startTime": "18:00",
+        "endTime": "02:00",
+        "venue": "Grand Hall",
+        "location": "https://maps.example/x",
+        "description": "Dinner for 200",
+        "internalNotes": "Deposit not paid",
+        "id": "E3",
+        "status": "cancelled",
+        "createdAt": "2027-01-10T08:00:00.000Z",
+        "updatedAt": "2027-01-13T09:00:00.000Z",
+        "confirmedAt": null,
+        "cancelledAt": "2027-01-13T09:00:00.000Z"
+      }
+    },
+    {
+      "collection": "messages",
+      "id": "E2",
+      "data": [
+        {
+          "id": "L1",
+          "text": "*Event confirmed: Gala*",
+          "preparedAt": "2027-01-12T09:01:00.000Z",
+          "channel": "whatsapp",
+          "handedOverAt": "2027-01-12T09:01:05.000Z",
+          "markedSentAt": "2027-01-12T09:02:00.000Z"
+        },
+        {
+          "id": "L2",
+          "text": "*Event confirmed: Gala*",
+          "preparedAt": "2027-01-13T09:01:00.000Z",
+          "channel": null,
+          "handedOverAt": null,
+          "markedSentAt": null
+        }
+      ]
+    },
+    {
+      "collection": "settings",
+      "id": "app",
+      "data": {
+        "companyName": "Blue Lantern",
+        "whatsappGroupName": "Team",
+        "reminderTime": "09:00",
+        "reminderLeadDays": 2,
+        "eventCategories": ["Wedding", "Other"]
+      }
+    }
+  ]
+}

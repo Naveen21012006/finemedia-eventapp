@@ -39,3 +39,16 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local configuration and credentials
+.env
+.env.*
+!.env.example
+*.keystore
+credentials.json
+
+# Backups of the app hold the names and phone numbers of clients
+event-manager-*.json
+
+# tests
+coverage/
